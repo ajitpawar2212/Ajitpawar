@@ -1,2 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajit Balaji Pawar | AI/ML, Data and Web Developer</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:Manrope,system-ui,sans-serif;background:linear-gradient(160deg,#0F172A,#14204a 55%,#0F172A) fixed;color:#e2e8f0}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif}
+h2{font-size:1.75rem;font-weight:700;margin-bottom:1rem;color:#fff}h3{font-weight:600;color:#fff;margin-bottom:.4rem}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:1rem;padding:1.25rem;backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(2,6,23,.35)}
+.btn{display:inline-block;padding:.65rem 1.1rem;border-radius:.6rem;font-weight:700;background:linear-gradient(90deg,#2563EB,#6366F1);color:#fff}
+.alt{background:transparent;border:1px solid #06B6D4;color:#a5f3fc}
+.grid3{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.view{display:none}.view.on{display:block;animation:in .25s}@keyframes in{from{opacity:0}}
+input,select,textarea{width:100%;background:#0F172A;border:1px solid #334155;border-radius:.6rem;padding:.7rem}
+nav a[aria-current]{background:#1E3A8A;color:#fff}
+@media(prefers-reduced-motion:reduce){.view.on{animation:none}}
+@media print{body{background:#fff;color:#000}header,footer,#wa,.noprint{display:none!important}.card{box-shadow:none;border:0}h2,h3{color:#000}}
 
-<h1> hey this is ajit pawar</h1>
+body{background:radial-gradient(900px 600px at 95% 0,#17274d,transparent),radial-gradient(700px 600px at 0 100%,#10293d,transparent),#111a2e;background-attachment:fixed}
+h1,h2,h3{font-weight:400;letter-spacing:-.02em}
+em{font-style:normal;color:#06B6D4;display:block}
+.eye,.btn,#nav a{font-family:"Space Mono",monospace;text-transform:uppercase;font-size:.72rem;letter-spacing:.12em}
+.eye{color:#06B6D4;margin-bottom:1rem}.eye:before{content:"";display:inline-block;width:2rem;height:1px;background:#06B6D4;margin-right:.7rem;vertical-align:middle}
+.head{font:400 clamp(2.4rem,8vw,4.5rem)/1.02 "Space Grotesk",sans-serif;color:#fff;letter-spacing:-.04em;margin-bottom:1.2rem}
+.lead{max-width:34rem;color:#94a3b8;margin-bottom:3rem}
+.card{border-radius:1.4rem;background:rgba(40,60,110,.22);box-shadow:none}
+.btn{border-radius:99px;background:linear-gradient(90deg,#06B6D4,#1d8ce8);color:#06152b}
+.alt{background:transparent;color:#e2e8f0;border:1px solid #475569}
+#nav a[aria-current]{background:none;color:#06B6D4}
+.logo{width:1.7rem;height:1.7rem;border:1px solid #06B6D4;transform:rotate(45deg)}
+.orb{position:relative;width:min(100%,24rem);aspect-ratio:1;margin:auto;display:grid;place-items:center}
+.orb i{position:absolute;inset:0;border:1px solid #06B6D433;border-radius:50%}.orb i+i{inset:13%;border-color:#6366F155}
+.orb b{width:46%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:700 3rem "Space Grotesk";color:#fff;background:radial-gradient(circle at 30% 20%,#2563EB,#17325f 75%);box-shadow:0 0 80px #2563EB66}
+.row{display:flex;gap:1.2rem;align-items:center;padding:1.6rem 0;border-top:1px solid #ffffff22}
+.go{flex:none;width:2.8rem;height:2.8rem;border:1px solid #64748b;border-radius:50%;display:grid;place-items:center;color:#fff}
+#resume .card{background:#dde9fd;color:#334155}#resume .card h2,#resume .card h3{color:#14203d}#resume .alt{color:#14203d}
+@media print{.head,.lead,.eye{display:none}}
+</style></head><body>
+<header class="sticky top-0 z-20 bg-[#0F172A]/95 border-b border-white/10">
+ <div class="max-w-6xl mx-auto flex items-center gap-3 p-3">
+  <a href="#home" class="flex items-center gap-4 mr-auto text-white text-xs tracking-widest pl-1"><span class="logo"></span><span>AJIT / <b>STUDIO</b></span></a>
+  <nav id="nav" class="hidden lg:flex absolute lg:static top-full inset-x-0 flex-col lg:flex-row bg-[#0F172A] lg:bg-transparent p-3 lg:p-0 text-sm"></nav>
+  <a href="#contact" class="btn alt">Hire me ↗</a>
+  <button id="menu" class="lg:hidden text-2xl px-2" aria-label="Menu" aria-expanded="false">☰</button>
+ </div>
+</header>
+<main class="max-w-6xl mx-auto px-4 py-8 min-h-[75vh]">
+
+<section id="home" class="view"><div class="grid lg:grid-cols-2 gap-10 items-center min-h-[70vh]"><div>
+<p class="eye">Independent AI / Data / Web studio</p>
+<h1 class="head">Ideas into <em>intelligent</em> experiences.</h1>
+<p class="lead !mb-8">I’m Ajit Balaji Pawar, an AI &amp; ML enthusiast building useful systems, expressive dashboards, and websites that feel clear, fast, and human.</p>
+<div class="flex flex-wrap gap-4 items-center"><a class="btn" href="#services">Explore services ↗</a><a href="#contact">Have a project? <span class="text-cyan-400">Let’s talk ↗</span></a></div></div>
+<div class="orb" aria-hidden="true"><i></i><i></i><b>AI</b></div></div></section>
+
+<section id="about" class="view"><h2>About and skills</h2><div class="grid3">
+ <div class="card"><h3>Profile</h3>AI &amp; ML student who builds data solutions and websites, and takes on freelance projects.</div>
+ <div class="card"><h3>Education</h3>FY B.Sc. Artificial Intelligence &amp; Machine Learning<br>ATSS College of Business Studies &amp; Computer Applications, SPPU, Pune</div>
+ <div class="card"><h3>Technical stack</h3>Python, Pandas, Seaborn, Jupyter, SQL, Excel, Power BI, CRM reporting, HTML, Tailwind CSS, JavaScript, Supabase, Streamlit</div></div></section>
+
+<section id="internships" class="view"><h2>Internships and tasks</h2>
+ <div class="grid lg:grid-cols-[2fr_1fr] gap-4 mb-4"><div class="card"><h3>EdVyro: AI &amp; Machine Learning Internship</h3><p>20 Oct 2026 – 19 Dec 2026<br>ID: EDV-DEC26TOFEB27-468</p>
+  <ul id="tasks" class="my-3 divide-y divide-white/10"></ul>
+  <div class="flex flex-wrap gap-3"><a class="btn" data-link="edvyroDrive">Drive proof</a><a class="btn alt" href="#certificates">View certificate</a></div></div><div id="proof" class="grid gap-4 content-start"></div></div>
+ <div class="grid3"><div class="card"><h3>Python Data Analysis Internship</h3><p class="mb-3">5 tasks: Jupyter Notebook, Pandas, Seaborn, EDA.</p><a class="btn" data-link="pythonDrive">Drive proof</a></div>
+ <div class="card"><h3>be10x: AI Tools &amp; ChatGPT Workshop</h3>Completed 20 Dec 2026</div></div></section>
+
+<section id="projects" class="view"><h2>Projects</h2><div id="filters" class="flex flex-wrap gap-2 mb-4"></div><div id="plist" class="grid3"></div></section>
+
+<section id="certificates" class="view"><h2>Certificates</h2><p class="mb-3">Tap a certificate to zoom.</p><div id="gallery" class="grid3"></div></section>
+
+<section id="services" class="view"><h2>Services</h2><div id="slist"></div></section>
+
+<section id="resume" class="view"><div class="card max-w-3xl mx-auto space-y-4">
+ <div><h2 class="!mb-1">Ajit Balaji Pawar</h2><p>Hadapsar, Pune | +91 8975673401 | ajitbpawar07@gmail.com</p></div>
+ <div><h3>Education</h3>FY B.Sc. AI &amp; ML, ATSS College of Business Studies &amp; Computer Applications (SPPU), Pune</div>
+ <div><h3>Skills</h3>Python, Pandas, Seaborn, SQL, Excel, Power BI, CRM reporting, HTML, Tailwind CSS, JavaScript, Supabase, Streamlit</div>
+ <div><h3>Internships</h3>EdVyro AI &amp; ML Internship (Oct – Dec 2026)<br>Python Data Analysis Internship (5 tasks)</div>
+ <div><h3>Projects</h3>PageLeaf churn prediction, Python data analysis, laptop e-commerce catalog, King Fitness Club prototype, paper trading concept</div>
+ <div><h3>Certifications</h3>EdVyro internship completion, Simplilearn Introduction to Data Science (2025), be10x AI Tools workshops (2026)</div>
+ <div class="noprint flex flex-wrap gap-3"><a class="btn" data-link="resumePdf">Download resume PDF</a><a class="btn alt" data-link="linkedin">View on LinkedIn</a><a class="btn alt" href="#contact">Contact me</a></div></div></section>
+
+<section id="contact" class="view"><h2>Contact us</h2><div class="grid md:grid-cols-2 gap-4">
+ <div class="space-y-4"><div id="details" class="card space-y-3"></div>
+  <iframe title="Map of Hadapsar, Pune" class="w-full h-64 rounded-2xl border-0" loading="lazy" src="https://maps.google.com/maps?q=Hadapsar,Pune,Maharashtra,India&z=13&output=embed"></iframe></div>
+ <form id="form" class="card space-y-3"><input name="n" placeholder="Name" required><input name="e" type="email" placeholder="Email" required>
+  <select name="s" id="service"></select><textarea name="m" rows="5" placeholder="Message" required></textarea>
+  <button class="btn w-full">Send on WhatsApp</button></form></div></section>
+</main>
+<footer class="border-t border-white/10 p-6 pb-24 text-center">© 2026 Ajit Balaji Pawar<br><a href="#contact" class="btn mt-3">Contact us</a></footer>
+<a id="wa" class="fixed bottom-4 right-4 z-30 bg-green-500 text-white font-bold rounded-full px-4 py-3 shadow-xl" target="_blank" rel="noopener" href="https://wa.me/918975673401?text=Hi%20Ajit,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.">WhatsApp</a>
+<dialog id="zoom" class="bg-transparent p-2 max-w-4xl backdrop:bg-black/90"><form method="dialog"><button class="btn mb-2">Close</button></form><img id="zimg" alt="Certificate" class="w-full"></dialog>
+
+<script>/* Embedded certificate photos */window.IMG={"done": "done.jpg", "report": "report.jpg", "offer": "offer.jpg", "claude": "claude.jpg", "ds": "ds.jpg"}</script>
+<script>
+/* ===== PASTE YOUR LINKS HERE (between the quotes) ===== */
+const LINKS={
+ linkedin:"https://www.linkedin.com/in/ajit-pawar-853075370",
+ resumePdf:"",     // [ADD_RESUME_PDF_LINK]
+ edvyroDrive:"",   // [ADD_EDVYRO_DRIVE_LINK]
+ pythonDrive:"",   // [ADD_DRIVE_LINK] Python internship
+ churn:"",         // PageLeaf project Drive / code
+ pythonProject:"", // Python analysis project
+ laptop:"", fitness:"", trading:""
+};
+/* [ADD_BE10X_CERTIFICATE_PHOTO] paste an image URL here for the 20 Dec certificate */
+const BE10X_PHOTO="";
+
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+const pages={home:"Home",about:"About & skills",internships:"Evidence",projects:"Projects",certificates:"Certificates",services:"Services",resume:"Resume",contact:"Contact"};
+$("#nav").innerHTML=Object.entries(pages).map(([k,v])=>`<a class="px-3 py-2 rounded-lg" href="#${k}">${v}</a>`).join("");
+function route(){const id=pages[location.hash.slice(1)]?location.hash.slice(1):"home";
+ $$(".view").forEach(v=>v.classList.toggle("on",v.id===id));
+ $$("#nav a").forEach(a=>a.hash==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ $("#nav").classList.add("hidden");$("#menu").setAttribute("aria-expanded","false");scrollTo(0,0)}
+addEventListener("hashchange",route);
+$("#menu").onclick=()=>$("#menu").setAttribute("aria-expanded",!$("#nav").classList.toggle("hidden"));
+
+$("#tasks").innerHTML=[["TASK-LINKEDIN: Offer-letter showcase",95,"A"],["Churn data exploration & baseline model (PageLeaf)",85,"B"],["Cross-validated model comparison & tuning",85,"B"],["Model explainability & fairness check",85,"B"],["Deployed churn prediction web demo capstone",85,"B"]]
+ .map(t=>`<li class="flex justify-between gap-3 py-2"><span>${t[0]}</span><b class="text-cyan-300 whitespace-nowrap">${t[1]}/100, ${t[2]}</b></li>`).join("");
+
+const P=[["PageLeaf Churn Prediction","AI/ML","churn","Python, ML, web demo","EdVyro capstone: churn model pipeline with a prediction demo."],
+["Python Data Analysis","Data Analysis","pythonProject","Jupyter, Pandas, Seaborn","Five tasks in cleaning, exploring and charting data."],
+["Commercial Laptop E-Commerce Catalog","Web Dev","laptop","Supabase, WhatsApp","Product catalog with database and WhatsApp enquiries."],
+["King Fitness Club","Web Dev","fitness","HTML, CSS, JavaScript","Website prototype for a fitness club."],
+["Paper Trading & AI Chart Analysis","AI/ML","trading","Streamlit, Python","Concept for practice trading with AI chart analysis."]];
+function show(f){$("#plist").innerHTML=P.filter(p=>f==="All"||p[1]===f).map(p=>`<div class="card flex flex-col min-h-[19rem]" style="background:linear-gradient(145deg,${p[1]==="Web Dev"?"#0e3f55":"#1b357a"},#17213d)"><div class="flex justify-between text-xs text-cyan-400"><span>0${P.indexOf(p)+1}</span><span>${p[1]}</span></div><div class="mt-auto pt-10"><h3 class="text-3xl">${p[0]}</h3><p class="text-sm text-slate-300">${p[4]}</p><div class="flex items-end justify-between gap-3 mt-4"><span class="text-xs text-slate-400">${p[3]}</span><a class="go" data-link="${p[2]}" aria-label="Open ${p[0]}">↗</a></div></div></div>`).join("");
+ $$("#filters button").forEach(b=>b.className="btn"+(b.textContent===f?"":" alt"));wire()}
+$("#filters").innerHTML=["All","AI/ML","Data Analysis","Web Dev"].map(f=>`<button>${f}</button>`).join("");
+$("#filters").onclick=e=>e.target.tagName==="BUTTON"&&show(e.target.textContent);
+
+const S=[["Website Development",["Business sites and portfolios","E-commerce catalogs","WhatsApp and database integration"]],
+["CRM/RPM Reports",["Company reporting dashboards","Sales and KPI tracking","Automated reports"]],
+["Power BI Dashboards",["Interactive visuals","Executive insights","KPI views"]],
+["Data Cleaning & Analysis",["Excel, CSV and SQL data","Exploratory analysis","Python/Pandas automation"]],
+["AI Tools & Automation",["Custom Python scripts","AI-powered tools","Business process automation"]]];
+$("#slist").innerHTML=S.map((s,i)=>`<div class="row"><span class="eye !mb-0 before:hidden">0${i+1}</span><div class="flex-1"><h3 class="text-2xl sm:text-4xl">${s[0]}</h3><p class="text-sm text-slate-400">${s[1].join(", ")}.</p></div><button class="go" data-s="${i}" aria-label="Contact for ${s[0]}">↗</button></div>`).join("");
+$("#service").innerHTML=S.map(s=>`<option>${s[0].replace("&","and")}</option>`).join("");
+$("#slist").onclick=e=>{const i=e.target.dataset.s;if(i){$("#service").selectedIndex=i;location.hash="contact"}};
+
+const C=[["EdVyro completion certificate","done"],["EdVyro evaluation report","report"],["EdVyro offer letter","offer"],["be10x AI Tools & ChatGPT, 20 Dec 2026","gpt"],["be10x AI Tools & Claude, 17 Dec 2026","claude"],["Simplilearn: Introduction to Data Science","ds"]];
+const IMG=window.IMG||{};IMG.gpt=BE10X_PHOTO;
+$("#gallery").innerHTML=C.filter(c=>IMG[c[1]]).map(([t,k])=>`<figure class="card">${IMG[k]?`<button data-k="${k}" class="w-full"><img src="${IMG[k]}" alt="${t}" class="w-full h-48 object-contain bg-white rounded-lg"></button>`:`<div class="h-48 grid place-items-center text-center border border-dashed border-cyan-400 rounded-lg">Photo coming soon</div>`}<figcaption class="mt-2">${t}</figcaption></figure>`).join("");
+$("#gallery").onclick=e=>{const b=e.target.closest("[data-k]");if(b){$("#zimg").src=IMG[b.dataset.k];$("#zoom").showModal()}};
+
+$("#details").innerHTML=[["Phone / WhatsApp","+91 8975673401"],["Email 1","ajitbpawar07@gmail.com"],["Email 2","ajitpawar5567@zohomail.in"],["LinkedIn",LINKS.linkedin]]
+ .map(([l,v])=>`<div class="flex items-center gap-3"><div class="flex-1 min-w-0 break-all"><small class="block text-slate-400">${l}</small>${v}</div><button class="btn alt" data-copy="${v}">Copy</button></div>`).join("");
+$("#details").onclick=async e=>{const v=e.target.dataset.copy;if(!v)return;try{await navigator.clipboard.writeText(v);e.target.textContent="Copied"}catch{prompt("Copy this:",v)}};
+
+$("#form").onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+ open("https://wa.me/918975673401?text="+encodeURIComponent(`Hi Ajit, I'm ${d.get("n")} (${d.get("e")}). Service: ${d.get("s")}. ${d.get("m")}`),"_blank")};
+
+/* Buttons with an empty link say so instead of going nowhere */
+function wire(){$$("[data-link]").forEach(a=>{const u=LINKS[a.dataset.link];a.style.cursor="pointer";
+ if(u){a.href=u;a.target="_blank";a.rel="noopener"}else a.onclick=()=>alert("This link will be added soon.")})}
+const H={about:["About & skills","Curious by nature.","Precise by craft.","FY B.Sc. AI & ML student at ATSS College (SPPU), Pune."],
+internships:["Verified work","Proof of work,","not just promise.","The internships and practice behind the portfolio."],
+projects:["Selected projects","Small systems.","Real momentum.","Experiments and builds, each turning a question into something useful."],
+certificates:["Certificates","Receipts for the","curiosity.","Tap any certificate to see it at full size."],
+services:["Services","Useful, beautiful,","built for action.","Freelance support for founders, teams and businesses."],
+resume:["Resume","A compact view","of the work.","Education, experience, projects and toolkit."],
+contact:["Contact","Bring a good","question.","Tell me what you’re building or where it’s stuck."]};
+Object.entries(H).forEach(([k,v],i)=>{const s=$("#"+k);s.querySelector(":scope>h2")?.remove();s.insertAdjacentHTML("afterbegin",`<div class="pt-6"><p class="eye">0${i+2} — ${v[0]}</p><h2 class="head">${v[1]}<em>${v[2]}</em></h2><p class="lead">${v[3]}</p></div>`)});
+$("#proof").innerHTML=[["offer","Offer letter"],["report","Evaluation report"]].map(([k,t])=>`<button class="card !p-2" data-k="${k}"><img src="${IMG[k]}" alt="${t}" class="w-full rounded-xl"><span class="eye before:hidden block !my-2">${t}</span></button>`).join("");
+$("#proof").onclick=$("#gallery").onclick;
+show("All");wire();route();
+</script></body></html>
