@@ -42,7 +42,7 @@ em{font-style:normal;color:#06B6D4;display:block}
   <a href="#home" class="flex items-center gap-4 mr-auto text-white text-xs tracking-widest pl-1"><span class="logo"></span><span>AJIT / <b>STUDIO</b></span></a>
   <nav id="nav" class="hidden lg:flex absolute lg:static top-full inset-x-0 flex-col lg:flex-row bg-[#0F172A] lg:bg-transparent p-3 lg:p-0 text-sm"></nav>
   <a href="#contact" class="btn alt">Hire me ↗</a>
- 
+  <button id="menu" class="lg:hidden text-2xl px-2" aria-label="Menu" aria-expanded="false">☰</button>
  </div>
 </header>
 <main class="max-w-6xl mx-auto px-4 py-8 min-h-[75vh]">
@@ -91,10 +91,8 @@ em{font-style:normal;color:#06B6D4;display:block}
 <footer class="border-t border-white/10 p-6 pb-24 text-center">© 2026 Ajit Balaji Pawar<br><a href="#contact" class="btn mt-3">Contact us</a></footer>
 <a id="wa" class="fixed bottom-4 right-4 z-30 bg-green-500 text-white font-bold rounded-full px-4 py-3 shadow-xl" target="_blank" rel="noopener" href="https://wa.me/918975673401?text=Hi%20Ajit,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.">WhatsApp</a>
 <dialog id="zoom" class="bg-transparent p-2 max-w-4xl backdrop:bg-black/90"><form method="dialog"><button class="btn mb-2">Close</button></form><img id="zimg" alt="Certificate" class="w-full"></dialog>
-<script>/* Embedded certificate photos */window.IMG={"done":"edvyro-internship-completion.png","report":"edvyro-internship-completion.png","offer":"edvyro-offer-letter.png","claude":"be10x-ai-tools-dec17.png","ds":"simplilearn-data-science.png"}</script>
- 
 
- 
+<script>/* Embedded certificate photos */window.IMG={"done": "done.jpg", "report": "report.jpg", "offer": "offer.jpg", "claude": "claude.jpg", "ds": "ds.jpg"}</script>
 <script>
 /* ===== PASTE YOUR LINKS HERE (between the quotes) ===== */
 const LINKS={
@@ -106,8 +104,7 @@ const LINKS={
  pythonProject:"", // Python analysis project
  laptop:"", fitness:"", trading:""
 };
-const BE10X_PHOTO="be10x-ai-chatgpt-dec20.png";
- 
+/* [ADD_BE10X_CERTIFICATE_PHOTO] paste an image URL here for the 20 Dec certificate */
 const BE10X_PHOTO="";
 
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
@@ -116,9 +113,9 @@ $("#nav").innerHTML=Object.entries(pages).map(([k,v])=>`<a class="px-3 py-2 roun
 function route(){const id=pages[location.hash.slice(1)]?location.hash.slice(1):"home";
  $$(".view").forEach(v=>v.classList.toggle("on",v.id===id));
  $$("#nav a").forEach(a=>a.hash==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
- 
+ $("#nav").classList.add("hidden");$("#menu").setAttribute("aria-expanded","false");scrollTo(0,0)}
 addEventListener("hashchange",route);
-
+$("#menu").onclick=()=>$("#menu").setAttribute("aria-expanded",!$("#nav").classList.toggle("hidden"));
 
 $("#tasks").innerHTML=[["TASK-LINKEDIN: Offer-letter showcase",95,"A"],["Churn data exploration & baseline model (PageLeaf)",85,"B"],["Cross-validated model comparison & tuning",85,"B"],["Model explainability & fairness check",85,"B"],["Deployed churn prediction web demo capstone",85,"B"]]
  .map(t=>`<li class="flex justify-between gap-3 py-2"><span>${t[0]}</span><b class="text-cyan-300 whitespace-nowrap">${t[1]}/100, ${t[2]}</b></li>`).join("");
