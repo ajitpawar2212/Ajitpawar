@@ -39,10 +39,9 @@ em{font-style:normal;color:#06B6D4;display:block}
 </style></head><body>
 <header class="sticky top-0 z-20 bg-[#0F172A]/95 border-b border-white/10">
  <div class="max-w-6xl mx-auto flex items-center gap-3 p-3">
-  <a href="#home" class="flex items-center gap-4 mr-auto text-white text-xs tracking-widest pl-1"><span class="logo"></span><span>AJIT / <b>STUDIO</b></span></a>
-  <nav id="nav" class="hidden lg:flex absolute lg:static top-full inset-x-0 flex-col lg:flex-row bg-[#0F172A] lg:bg-transparent p-3 lg:p-0 text-sm"></nav>
-  <a href="#contact" class="btn alt">Hire me ↗</a>
-  <button id="menu" class="lg:hidden text-2xl px-2" aria-label="Menu" aria-expanded="false">☰</button>
+  <a href="#home" class="flex items-center gap-3 mr-auto text-white text-xs tracking-widest pl-1 shrink-0"><span class="logo"></span><span>AJIT / <b>STUDIO</b></span></a>
+  <nav id="nav" class="flex items-center gap-1 overflow-x-auto whitespace-nowrap text-xs max-w-[46vw] sm:max-w-none"></nav>
+  <a href="#contact" class="btn alt shrink-0">Hire me ↗</a>
  </div>
 </header>
 <main class="max-w-6xl mx-auto px-4 py-8 min-h-[75vh]">
@@ -92,30 +91,21 @@ em{font-style:normal;color:#06B6D4;display:block}
 <a id="wa" class="fixed bottom-4 right-4 z-30 bg-green-500 text-white font-bold rounded-full px-4 py-3 shadow-xl" target="_blank" rel="noopener" href="https://wa.me/918975673401?text=Hi%20Ajit,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project.">WhatsApp</a>
 <dialog id="zoom" class="bg-transparent p-2 max-w-4xl backdrop:bg-black/90"><form method="dialog"><button class="btn mb-2">Close</button></form><img id="zimg" alt="Certificate" class="w-full"></dialog>
 
-<script>/* Embedded certificate photos */window.IMG={"done": "done.jpg", "report": "report.jpg", "offer": "offer.jpg", "claude": "claude.jpg", "ds": "ds.jpg"}</script>
+<script>/* Embedded certificate photos */window.IMG={"done":"edvyro-internship-completion.png","report":"edvyro-internship-completion.png","offer":"edvyro-offer-letter.png","claude":"be10x-ai-tools-dec17.png","ds":"simplilearn-data-science.png"}</script>
 <script>
-/* ===== PASTE YOUR LINKS HERE (between the quotes) ===== */
 const LINKS={
  linkedin:"https://www.linkedin.com/in/ajit-pawar-853075370",
- resumePdf:"",     // [ADD_RESUME_PDF_LINK]
- edvyroDrive:"",   // [ADD_EDVYRO_DRIVE_LINK]
- pythonDrive:"",   // [ADD_DRIVE_LINK] Python internship
- churn:"",         // PageLeaf project Drive / code
- pythonProject:"", // Python analysis project
- laptop:"", fitness:"", trading:""
+ resumePdf:"",edvyroDrive:"",pythonDrive:"",churn:"",pythonProject:"",laptop:"",fitness:"",trading:""
 };
-/* [ADD_BE10X_CERTIFICATE_PHOTO] paste an image URL here for the 20 Dec certificate */
-const BE10X_PHOTO="";
+const BE10X_PHOTO="be10x-ai-chatgpt-dec20.png";
 
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
-const pages={home:"Home",about:"About & skills",internships:"Evidence",projects:"Projects",certificates:"Certificates",services:"Services",resume:"Resume",contact:"Contact"};
-$("#nav").innerHTML=Object.entries(pages).map(([k,v])=>`<a class="px-3 py-2 rounded-lg" href="#${k}">${v}</a>`).join("");
+const pages={home:"Home",about:"About",internships:"Evidence",projects:"Projects",certificates:"Certs",services:"Services",resume:"Resume",contact:"Contact"};
+$("#nav").innerHTML=Object.entries(pages).map(([k,v])=>`<a class="px-2.5 py-1.5 rounded-lg" href="#${k}">${v}</a>`).join("");
 function route(){const id=pages[location.hash.slice(1)]?location.hash.slice(1):"home";
  $$(".view").forEach(v=>v.classList.toggle("on",v.id===id));
- $$("#nav a").forEach(a=>a.hash==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
- $("#nav").classList.add("hidden");$("#menu").setAttribute("aria-expanded","false");scrollTo(0,0)}
+ $$("#nav a").forEach(a=>a.hash==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));scrollTo(0,0)}
 addEventListener("hashchange",route);
-$("#menu").onclick=()=>$("#menu").setAttribute("aria-expanded",!$("#nav").classList.toggle("hidden"));
 
 $("#tasks").innerHTML=[["TASK-LINKEDIN: Offer-letter showcase",95,"A"],["Churn data exploration & baseline model (PageLeaf)",85,"B"],["Cross-validated model comparison & tuning",85,"B"],["Model explainability & fairness check",85,"B"],["Deployed churn prediction web demo capstone",85,"B"]]
  .map(t=>`<li class="flex justify-between gap-3 py-2"><span>${t[0]}</span><b class="text-cyan-300 whitespace-nowrap">${t[1]}/100, ${t[2]}</b></li>`).join("");
@@ -141,7 +131,7 @@ $("#slist").onclick=e=>{const i=e.target.dataset.s;if(i){$("#service").selectedI
 
 const C=[["EdVyro completion certificate","done"],["EdVyro evaluation report","report"],["EdVyro offer letter","offer"],["be10x AI Tools & ChatGPT, 20 Dec 2026","gpt"],["be10x AI Tools & Claude, 17 Dec 2026","claude"],["Simplilearn: Introduction to Data Science","ds"]];
 const IMG=window.IMG||{};IMG.gpt=BE10X_PHOTO;
-$("#gallery").innerHTML=C.filter(c=>IMG[c[1]]).map(([t,k])=>`<figure class="card">${IMG[k]?`<button data-k="${k}" class="w-full"><img src="${IMG[k]}" alt="${t}" class="w-full h-48 object-contain bg-white rounded-lg"></button>`:`<div class="h-48 grid place-items-center text-center border border-dashed border-cyan-400 rounded-lg">Photo coming soon</div>`}<figcaption class="mt-2">${t}</figcaption></figure>`).join("");
+$("#gallery").innerHTML=C.filter(c=>IMG[c[1]]).map(([t,k])=>`<figure class="card">${IMG[k]?`<button data-k="${k}" class="w-full"><img src="${IMG[k]}" alt="${t}" onerror="this.closest('figure').style.display='none'" class="w-full h-48 object-contain bg-white rounded-lg"></button>`:`<div class="h-48 grid place-items-center text-center border border-dashed border-cyan-400 rounded-lg">Photo coming soon</div>`}<figcaption class="mt-2">${t}</figcaption></figure>`).join("");
 $("#gallery").onclick=e=>{const b=e.target.closest("[data-k]");if(b){$("#zimg").src=IMG[b.dataset.k];$("#zoom").showModal()}};
 
 $("#details").innerHTML=[["Phone / WhatsApp","+91 8975673401"],["Email 1","ajitbpawar07@gmail.com"],["Email 2","ajitpawar5567@zohomail.in"],["LinkedIn",LINKS.linkedin]]
@@ -151,7 +141,6 @@ $("#details").onclick=async e=>{const v=e.target.dataset.copy;if(!v)return;try{a
 $("#form").onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
  open("https://wa.me/918975673401?text="+encodeURIComponent(`Hi Ajit, I'm ${d.get("n")} (${d.get("e")}). Service: ${d.get("s")}. ${d.get("m")}`),"_blank")};
 
-/* Buttons with an empty link say so instead of going nowhere */
 function wire(){$$("[data-link]").forEach(a=>{const u=LINKS[a.dataset.link];a.style.cursor="pointer";
  if(u){a.href=u;a.target="_blank";a.rel="noopener"}else a.onclick=()=>alert("This link will be added soon.")})}
 const H={about:["About & skills","Curious by nature.","Precise by craft.","FY B.Sc. AI & ML student at ATSS College (SPPU), Pune."],
@@ -162,7 +151,7 @@ services:["Services","Useful, beautiful,","built for action.","Freelance support
 resume:["Resume","A compact view","of the work.","Education, experience, projects and toolkit."],
 contact:["Contact","Bring a good","question.","Tell me what you’re building or where it’s stuck."]};
 Object.entries(H).forEach(([k,v],i)=>{const s=$("#"+k);s.querySelector(":scope>h2")?.remove();s.insertAdjacentHTML("afterbegin",`<div class="pt-6"><p class="eye">0${i+2} — ${v[0]}</p><h2 class="head">${v[1]}<em>${v[2]}</em></h2><p class="lead">${v[3]}</p></div>`)});
-$("#proof").innerHTML=[["offer","Offer letter"],["report","Evaluation report"]].map(([k,t])=>`<button class="card !p-2" data-k="${k}"><img src="${IMG[k]}" alt="${t}" class="w-full rounded-xl"><span class="eye before:hidden block !my-2">${t}</span></button>`).join("");
+$("#proof").innerHTML=[["offer","Offer letter"],["report","Evaluation report"]].map(([k,t])=>`<button class="card !p-2" data-k="${k}"><img src="${IMG[k]}" alt="${t}" onerror="this.closest('button').style.display='none'" class="w-full rounded-xl"><span class="eye before:hidden block !my-2">${t}</span></button>`).join("");
 $("#proof").onclick=$("#gallery").onclick;
 show("All");wire();route();
 </script></body></html>
